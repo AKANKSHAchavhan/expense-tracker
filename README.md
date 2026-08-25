@@ -158,7 +158,7 @@ The test suite covers:
 * Calculating total expenses
 * Calculating balance
 
-**8 service-layer unit tests are implemented.**
+**88 service-layer unit tests are implemented and passing.**
 
 ---
 
